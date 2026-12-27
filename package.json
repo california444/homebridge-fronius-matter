@@ -36,7 +36,7 @@
     "url": "https://github.com/california444/homebridge-fronius-matter/issues"
   },
   "devDependencies": {
-    "@semantic-release/commit-analyzer": "^13.0.1",
+    "@semantic-release/commit-analyzer": "^14.0.0",
     "@semantic-release/github": "^12.0.10",
     "@semantic-release/release-notes-generator": "^14.1.1",
     "conventional-changelog-conventionalcommits": "^9.3.1",
